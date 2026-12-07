@@ -38,40 +38,41 @@ type NoteData = {
   id: string;
   title: string;
   text: string;
-  accent: string; // hex, drives wing color + fold mark
+  accent: string;
+  _id?: string;
 };
 
 const DEFAULT_NOTES: NoteData[] = [
   {
-    id: "n1",
-    title: "01",
-    text: "Every butterfly escapes... except me. I've been happily in love with you, Sweety, since day one. 🤍",
-    accent: "#D98E7E",
+    "id": "n1",
+    "title": "01",
+    "text": "Pata hai baby, tumhari ek smile meri poori duniya beautiful bana deti hai. I hope tum hamesha aise hi smile karti raho. You are my happiest little blessing. 🥹❤️",
+    "accent": "#ffb6c1"
   },
   {
-    id: "n2",
-    title: "02",
-    text: "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai, Sweety. 🫶",
-    accent: "#C9A15E",
+    "id": "n2",
+    "title": "02",
+    "text": "12th October 2025 ko hum strangers the, aur aaj tum meri life ka itna beautiful part ho. Kabhi socha nahi tha ek mulaqat itni special story ban jayegi. ❤️",
+    "accent": "#c8a2e8"
   },
   {
-    id: "n3",
-    title: "03",
-    text: "Tumne butterfly ko touch kiya... aur meri heartbeat phir se skip kar gayi, my beautiful girl. 😭❤️",
-    accent: "#7E9C68",
+    "id": "n3",
+    "title": "03",
+    "text": "Tumhari smile, tumhari aankhein, tumhara pyaara sa gussa aur tumhari cute si childish harkatein… mujhe tumhara har version bohot pyaara lagta hai. Meri favourite girl, always you! 🐼❤️",
+    "accent": "#a7d8f0"
   },
   {
-    id: "n4",
-    title: "04",
-    text: "Looks like you're really good at catching butterflies... no wonder you caught my heart so effortlessly. ❤️",
-    accent: "#B27A94",
+    "id": "n4",
+    "title": "04",
+    "text": "Baby, life mein chahe kitne bhi ups and downs aayein, I want us to keep understanding each other, supporting each other and making efforts. You will always have someone cheering for you. 🫂",
+    "accent": "#ffcba4"
   },
   {
-    id: "n5",
-    title: "05",
-    text: "Happy Birthday to my favorite girl in the world! You own my whole heart forever, Sweety. 🦋✨",
-    accent: "#7C8FA6",
-  },
+    "id": "n5",
+    "title": "05",
+    "text": "Agar mujhe har baar apni favourite person choose karne ka mauka mile, toh main har baar tumhe hi choose karunga. Is lifetime mein bhi, aur har lifetime mein bhi. Iloveeeeyouuuuu, Peehudaaaa! ❤️♾️",
+    "accent": "#fff4d6"
+  }
 ];
 
 /* ------------------------------- utilities -------------------------------- */

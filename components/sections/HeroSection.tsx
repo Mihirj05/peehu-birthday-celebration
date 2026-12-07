@@ -41,7 +41,7 @@ export const HeroSection = () => {
 
       {/* Top row: quiet date stamp */}
       <div className="hero-mono flex items-center justify-between px-6 pt-4 xs:pt-5 sm:px-14 sm:pt-8 text-[11px] uppercase tracking-[0.25em] text-[#8A8A80] z-20 shrink-0">
-        <span>Happy Birthday · Sweety</span>
+        <span>Happy Birthday · Peehudaaaa</span>
       </div>
 
       {/* Headline & content — film trail positioned between headline and text on mobile */}
@@ -51,7 +51,7 @@ export const HeroSection = () => {
           <br />
           <span className="font-bold">Birthday</span>
           <br/>
-          <span className="font-bold mt-0.5 sm:mt-1 mb-1 sm:mb-2 text-amber-500">Sweety</span>
+          <span className="font-bold mt-0.5 sm:mt-1 mb-1 sm:mb-2 text-amber-500">Peehudaaaa</span>
         </h1>
 
         {/* Mobile film trail — rotated 15 degrees clockwise */}
@@ -129,7 +129,16 @@ export const HeroSection = () => {
         <div className="mt-1 xs:mt-3 sm:mt-6 shrink-0">
           <div className="h-px w-16 xs:w-20 bg-[#9C7A3F]" />
           <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">
-            wishing you a day filled with love, laughter, and all the happiness your heart can hold. May this year bring you endless joy and unforgettable memories. Happy Birthday!
+            Happy Birthday, My Peehudaaaa! ❤️
+My Malkin, My Kanmani, My Pyaari Si Baby 🐼🌸
+To the girl who became my happiness, my sukoon, my biggest smile and the most beautiful part of my everyday life. 🥹❤️
+
+Wishing you a day filled with love, laughter and all the happiness your heart can hold. 💗
+May this new year of your life bring you endless joy, beautiful surprises, dreams coming true and countless unforgettable memories. May your smile always shine as brightly as it does today. 🌷✨
+You deserve all the love and happiness in this world, my jaan! 🧿
+Today, the whole little world is celebrating YOU! 🥹❤️
+I love youuuuu sooooo muchhhh!
+Forever yours, Your Aloo Paratha ❤️🫂
           </p>
         </div>
       </div>
