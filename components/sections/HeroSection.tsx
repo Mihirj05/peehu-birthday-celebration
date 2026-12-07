@@ -128,8 +128,7 @@ export const HeroSection = () => {
 
         <div className="mt-1 xs:mt-3 sm:mt-6 shrink-0">
           <div className="h-px w-16 xs:w-20 bg-[#9C7A3F]" />
-          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">
-            Happy Birthday, My Peehudaaaa! ❤️
+          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">Happy Birthday, My Peehudaaaa! ❤️
 My Malkin, My Kanmani, My Pyaari Si Baby 🐼🌸
 To the girl who became my happiness, my sukoon, my biggest smile and the most beautiful part of my everyday life. 🥹❤️
 
@@ -138,8 +137,7 @@ May this new year of your life bring you endless joy, beautiful surprises, dream
 You deserve all the love and happiness in this world, my jaan! 🧿
 Today, the whole little world is celebrating YOU! 🥹❤️
 I love youuuuu sooooo muchhhh!
-Forever yours, Your Aloo Paratha ❤️🫂
-          </p>
+Forever yours, Your Aloo Paratha ❤️🫂</p>
         </div>
       </div>
 
